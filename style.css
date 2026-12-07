@@ -1,0 +1,2289 @@
+
+/* ==========================================
+   THUNGA FAMILY LEGACY
+   CLASSIC BOTANICAL HERITAGE THEME
+   ========================================== */
+
+
+/* GLOBAL COLOURS */
+
+:root {
+
+    --forest: #203b2c;
+    --dark-forest: #10291e;
+    --olive: #647451;
+    --leaf: #8da675;
+
+    --gold: #b99a60;
+    --light-gold: #dfcba1;
+
+    --ivory: #faf6eb;
+    --parchment: #eee5d2;
+    --paper: #fffdf5;
+
+    --text: #344238;
+    --muted: #74796a;
+    --border: #d7c7a5;
+
+}
+
+
+/* RESET */
+
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+html {
+
+    scroll-behavior: smooth;
+    scroll-padding-top: 120px;
+
+}
+
+body {
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    background:
+        radial-gradient(
+            ellipse at top left,
+            #e9e1cd,
+            transparent 50%
+        ),
+        var(--ivory);
+
+    color: var(--text);
+
+    line-height: 1.7;
+
+}
+
+a {
+
+    color: inherit;
+    text-decoration: none;
+
+}
+
+a:focus-visible,
+summary:focus-visible {
+
+    outline: 3px solid var(--gold);
+    outline-offset: 5px;
+
+}
+
+::selection {
+
+    background: var(--light-gold);
+    color: var(--forest);
+
+}
+
+
+/* ==========================================
+   NAVIGATION BAR
+   ========================================== */
+
+.navbar {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    padding: 18px 7%;
+
+    background: var(--ivory);
+
+    border-bottom: 2px solid var(--gold);
+
+    box-shadow: 0 3px 20px #00000008;
+
+}
+
+.logo {
+
+    font-size: 27px;
+
+    letter-spacing: 6px;
+
+    color: var(--forest);
+
+    text-align: center;
+
+    font-weight: bold;
+
+    line-height: 1.3;
+
+}
+
+.logo span {
+
+    color: var(--gold);
+
+}
+
+.logo small {
+
+    display: block;
+
+    font-size: 9px;
+
+    letter-spacing: 4px;
+
+    color: #947743;
+
+    margin-top: 5px;
+
+}
+
+nav {
+
+    display: flex;
+    gap: 32px;
+
+}
+
+nav a {
+
+    position: relative;
+
+    font-size: 15px;
+
+    color: var(--forest);
+
+    padding-bottom: 5px;
+
+}
+
+nav a::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: 0;
+
+    width: 0;
+    height: 1px;
+
+    background: var(--gold);
+
+    transition: width 0.4s ease;
+
+}
+
+nav a:hover::after {
+
+    width: 100%;
+
+}
+
+
+/* ==========================================
+   CLASSIC HERO SECTION
+   ========================================== */
+
+.hero {
+
+    position: relative;
+
+    min-height: 760px;
+
+    overflow: hidden;
+
+    padding: 35px;
+
+    background:
+        radial-gradient(
+            ellipse at 80% 0%,
+            #71805466,
+            transparent 50%
+        ),
+        radial-gradient(
+            ellipse at 10% 80%,
+            #a8a16a22,
+            transparent 45%
+        ),
+        linear-gradient(
+            135deg,
+            #10291e,
+            #294b35,
+            #203b2c
+        );
+
+    color: var(--ivory);
+
+}
+
+.hero-frame {
+
+    position: relative;
+
+    z-index: 2;
+
+    min-height: 690px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    border: 1px solid var(--gold);
+
+    outline: 1px solid #b99a6040;
+    outline-offset: 7px;
+
+    padding: 40px 20px;
+
+}
+
+.eyebrow {
+
+    font-size: 12px;
+
+    letter-spacing: 5px;
+
+    color: var(--light-gold);
+
+    margin-bottom: 22px;
+
+    animation: fadeUp 1.5s ease both;
+
+}
+
+.hero h1 {
+
+    font-size: clamp(40px, 6vw, 82px);
+
+    font-weight: normal;
+
+    line-height: 1.2;
+
+    letter-spacing: 1px;
+
+    animation: fadeUp 1.5s 0.3s ease both;
+
+}
+
+.subtitle {
+
+    color: var(--light-gold);
+
+    font-size: clamp(16px, 2vw, 23px);
+
+    font-style: italic;
+
+    margin-top: 20px;
+
+    animation: fadeUp 1.5s 0.6s ease both;
+
+}
+
+
+/* ==========================================
+   ANIMATED ANCESTRAL TREE
+   ========================================== */
+
+.ancestral-tree {
+
+    width: 480px;
+
+    max-width: 100%;
+
+    margin: 15px auto 0;
+
+    animation: treeSway 9s ease-in-out infinite;
+
+    transform-origin: bottom center;
+
+}
+
+.ancestral-tree svg {
+
+    display: block;
+
+    width: 100%;
+
+    height: auto;
+
+    overflow: visible;
+
+}
+
+.tree-wood {
+
+    fill: none;
+
+    stroke: #c3a477;
+
+    stroke-width: 6;
+
+    stroke-linecap: round;
+
+    stroke-linejoin: round;
+
+}
+
+.tree-wood path {
+
+    stroke-dasharray: 500;
+
+    stroke-dashoffset: 500;
+
+    animation: growTree 3.5s ease forwards;
+
+}
+
+.tree-wood .trunk {
+
+    stroke-width: 18;
+
+}
+
+.tree-canopy {
+
+    fill: #91a979;
+
+}
+
+.tree-canopy ellipse {
+
+    opacity: 0;
+
+    transform-box: fill-box;
+
+    transform-origin: center;
+
+    animation: bloom 1.6s 2.2s ease forwards;
+
+}
+
+.tree-canopy ellipse:nth-child(3n) {
+
+    fill: #b0b98a;
+
+    animation-delay: 2.5s;
+
+}
+
+.tree-canopy ellipse:nth-child(4n) {
+
+    fill: #718e60;
+
+    animation-delay: 2.8s;
+
+}
+
+.tree-canopy ellipse:nth-child(5n) {
+
+    fill: #c0bc83;
+
+}
+
+@keyframes growTree {
+
+    from {
+        stroke-dashoffset: 500;
+    }
+
+    to {
+        stroke-dashoffset: 0;
+    }
+
+}
+
+@keyframes bloom {
+
+    from {
+
+        opacity: 0;
+        scale: 0.2;
+
+    }
+
+    to {
+
+        opacity: 1;
+        scale: 1;
+
+    }
+
+}
+
+@keyframes treeSway {
+
+    0%, 100% {
+        transform: rotate(-1deg);
+    }
+
+    50% {
+        transform: rotate(1deg);
+    }
+
+}
+
+
+/* ANCESTOR NAME */
+
+.ancestor-name {
+
+    font-size: clamp(20px, 3vw, 30px);
+
+    color: var(--light-gold);
+
+    letter-spacing: 2px;
+
+    animation: fadeUp 1.5s 1s ease both;
+
+}
+
+.hero-caption {
+
+    font-size: 12px;
+
+    letter-spacing: 3px;
+
+    text-transform: uppercase;
+
+    margin: 8px 0 25px;
+
+    color: #c6d2bb;
+
+}
+
+.classic-button {
+
+    display: inline-block;
+
+    padding: 13px 30px;
+
+    border: 1px solid var(--gold);
+
+    background: var(--light-gold);
+
+    color: var(--forest);
+
+    font-size: 15px;
+
+    transition: 0.4s ease;
+
+}
+
+.classic-button:hover {
+
+    background: var(--ivory);
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 8px 30px #00000033;
+
+}
+
+
+/* ==========================================
+   NATURAL FALLING LEAVES
+   ========================================== */
+
+.leaves {
+
+    position: absolute;
+
+    inset: 0;
+
+    overflow: hidden;
+
+    pointer-events: none;
+
+    z-index: 1;
+
+}
+
+.leaves span {
+
+    position: absolute;
+
+    top: -60px;
+
+    width: 18px;
+    height: 32px;
+
+    background:
+        linear-gradient(
+            45deg,
+            #657f48,
+            #b1b97e
+        );
+
+    border-radius: 90% 0 90% 0;
+
+    opacity: 0;
+
+    animation: fallingLeaf 13s linear infinite;
+
+}
+
+.leaves span::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 1px;
+    height: 85%;
+
+    background: #e0d9ad80;
+
+    left: 50%;
+
+    top: 2px;
+
+    transform: rotate(25deg);
+
+}
+
+.leaves span:nth-child(1) {
+
+    left: 5%;
+    animation-delay: -2s;
+
+}
+
+.leaves span:nth-child(2) {
+
+    left: 17%;
+    animation-delay: -7s;
+    animation-duration: 16s;
+
+}
+
+.leaves span:nth-child(3) {
+
+    left: 30%;
+    animation-delay: -4s;
+    animation-duration: 12s;
+
+}
+
+.leaves span:nth-child(4) {
+
+    left: 45%;
+    animation-delay: -9s;
+
+}
+
+.leaves span:nth-child(5) {
+
+    left: 58%;
+    animation-delay: -1s;
+    animation-duration: 18s;
+
+}
+
+.leaves span:nth-child(6) {
+
+    left: 70%;
+    animation-delay: -6s;
+
+}
+
+.leaves span:nth-child(7) {
+
+    left: 82%;
+    animation-delay: -10s;
+    animation-duration: 15s;
+
+}
+
+.leaves span:nth-child(8) {
+
+    left: 92%;
+    animation-delay: -3s;
+
+}
+
+@keyframes fallingLeaf {
+
+    0% {
+
+        transform: translate(0, -60px)
+                   rotate(0deg);
+
+        opacity: 0;
+
+    }
+
+    15% {
+
+        opacity: 0.65;
+
+    }
+
+    50% {
+
+        transform: translate(60px, 420px)
+                   rotate(180deg);
+
+        opacity: 0.55;
+
+    }
+
+    100% {
+
+        transform: translate(-40px, 950px)
+                   rotate(360deg);
+
+        opacity: 0;
+
+    }
+
+}
+
+
+/* ==========================================
+   GENERAL FADE ANIMATION
+   ========================================== */
+
+@keyframes fadeUp {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(30px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+/* ==========================================
+   FAMILY STATISTICS
+   ========================================== */
+
+.statistics {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 650px;
+    margin: 45px auto;
+    padding: 0 25px;
+    gap: 0;
+}
+
+.stat {
+    text-align: center;
+    padding: 25px 30px;
+    border: none;
+}
+
+.stat:first-child {
+    border-right: 1px solid var(--border);
+}
+
+.stat:last-child {
+    border: none;
+}
+
+
+
+
+
+/* .statistics {
+
+    max-width: 1150px;
+
+    margin: 45px auto;
+
+    padding: 0 25px;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+}
+
+.stat {
+
+    text-align: center;
+
+    padding: 20px 15px;
+
+    border-right: 1px solid var(--border);
+
+}
+
+.stat:last-child {
+
+    border-right: none;
+
+} */
+
+.stat h2 {
+
+    font-size: 43px;
+
+    color: var(--forest);
+
+    font-weight: normal;
+
+}
+
+.stat p {
+
+    font-size: 13px;
+
+    color: var(--muted);
+
+}
+
+
+/* ==========================================
+   CLASSIC SECTION HEADINGS
+   ========================================== */
+
+.section-heading {
+
+    text-align: center;
+
+    margin-bottom: 45px;
+
+}
+
+.ornament {
+
+    display: block;
+
+    font-size: 42px;
+
+    color: var(--gold);
+
+    line-height: 1.3;
+
+    margin-bottom: 10px;
+
+}
+
+.section-heading > p:first-of-type {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 10px;
+
+    letter-spacing: 4px;
+
+    color: #947743;
+
+    font-weight: bold;
+
+}
+
+.section-heading h2 {
+
+    font-size: clamp(30px, 4vw, 48px);
+
+    font-weight: normal;
+
+    color: var(--forest);
+
+    margin: 15px 0;
+
+}
+
+.decorative-line {
+
+    width: 130px;
+
+    height: 1px;
+
+    background: var(--gold);
+
+    margin: 22px auto;
+
+    position: relative;
+
+}
+
+.decorative-line::after {
+
+    content: "◆";
+
+    position: absolute;
+
+    left: 50%;
+    top: 50%;
+
+    transform: translate(-50%, -50%);
+
+    color: var(--gold);
+
+    font-size: 12px;
+
+}
+
+.description {
+
+    font-style: italic;
+
+    color: var(--muted);
+
+    font-size: 17px;
+
+}
+
+
+/* ==========================================
+   ANTIQUE PORTRAIT FRAMES
+   ========================================== */
+
+.portrait {
+
+    width: 78px;
+    height: 90px;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 14px;
+
+    background:
+        radial-gradient(
+            ellipse at top,
+            #fffaf0,
+            var(--parchment)
+        );
+
+    border: 3px double var(--gold);
+
+    outline: 1px solid #d7c7a5;
+
+    outline-offset: 4px;
+
+    color: var(--forest);
+
+    font-size: 28px;
+
+    box-shadow: 0 5px 12px #3c352412;
+
+    transition: 0.4s ease;
+
+    overflow: hidden;
+
+}
+
+.portrait.large {
+
+    width: 115px;
+    height: 135px;
+
+    font-size: 45px;
+
+}
+
+.portrait.small {
+
+    width: 52px;
+    height: 60px;
+
+    font-size: 17px;
+
+    border-width: 2px;
+
+    outline-offset: 2px;
+
+}
+
+.portrait img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+.person:hover .portrait,
+.founder-card:hover .portrait,
+.son-card:hover .portrait {
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 0 20px #b99a6055;
+
+}
+
+
+/* ==========================================
+   ROOTS AND FOUNDERS
+   ========================================== */
+
+.roots-section {
+
+    max-width: 1300px;
+
+    margin: auto;
+
+    padding: 45px 30px 80px;
+
+}
+
+.founders {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 25px;
+
+}
+
+.founder-card {
+
+    width: 235px;
+
+    padding: 35px 20px;
+
+    text-align: center;
+
+    background: var(--paper);
+
+    border: 1px solid var(--gold);
+
+    outline: 1px solid var(--border);
+
+    outline-offset: 5px;
+
+    box-shadow: 0 10px 25px #00000008;
+
+    animation: founderGlow 5s ease-in-out infinite;
+
+}
+
+.founder-card h3 {
+
+    font-size: 24px;
+
+    color: var(--forest);
+
+    font-weight: normal;
+
+}
+
+.founder-card p {
+
+    font-size: 13px;
+
+    color: var(--muted);
+
+    font-style: italic;
+
+}
+
+.marriage-symbol {
+
+    color: var(--gold);
+
+    font-size: 21px;
+
+    flex-shrink: 0;
+
+}
+
+@keyframes founderGlow {
+
+    0%, 100% {
+
+        box-shadow: 0 5px 20px #b99a6010;
+
+    }
+
+    50% {
+
+        box-shadow: 0 5px 25px #b99a6040;
+
+    }
+
+}
+
+
+/* CONNECTING FAMILY TREE LINES */
+
+.connector {
+
+    width: 1px;
+
+    height: 35px;
+
+    margin: auto;
+
+    background: var(--gold);
+
+}
+
+.generation-label {
+
+    width: fit-content;
+
+    margin: 0 auto 25px;
+
+    padding: 8px 25px;
+
+    background: var(--parchment);
+
+    border: 1px solid var(--border);
+
+    color: var(--forest);
+
+    font-size: 15px;
+
+    font-style: italic;
+
+}
+
+
+/* ==========================================
+   FOUR SONS OVERVIEW
+   ========================================== */
+
+.sons-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 25px;
+
+    position: relative;
+
+    padding-top: 35px;
+
+}
+
+.sons-grid::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+
+    left: 12.5%;
+    right: 12.5%;
+
+    height: 1px;
+
+    background: var(--gold);
+
+}
+
+.son-card {
+
+    position: relative;
+
+    text-align: center;
+
+    padding: 25px 15px;
+
+    background: var(--paper);
+
+    border: 1px solid var(--border);
+
+    outline: 1px solid #d7c7a560;
+
+    outline-offset: 4px;
+
+    transition: 0.4s ease;
+
+}
+
+.son-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 1px;
+    height: 35px;
+
+    background: var(--gold);
+
+    left: 50%;
+    top: -36px;
+
+}
+
+.son-card:hover {
+
+    background: #f6efdf;
+
+    box-shadow: 0 8px 25px #00000012;
+
+    border-color: var(--gold);
+
+}
+
+.roman {
+
+    display: block;
+
+    color: var(--gold);
+
+    font-size: 24px;
+
+    margin-bottom: 20px;
+
+}
+
+.son-card h3 {
+
+    font-size: 22px;
+
+    font-weight: normal;
+
+    color: var(--forest);
+
+}
+
+.son-card p {
+
+    font-size: 14px;
+
+    color: var(--muted);
+
+    font-style: italic;
+
+}
+
+.explore {
+
+    display: block;
+
+    margin-top: 20px;
+
+    color: #947743;
+
+    font-size: 13px;
+
+}
+
+
+/* ==========================================
+   FAMILY BRANCH COLOURS
+   ========================================== */
+
+.branch-one {
+
+    --branch-color: #35543c;
+    --branch-light: #e6ecdd;
+
+}
+
+.branch-two {
+
+    --branch-color: #50666c;
+    --branch-light: #e4ebeb;
+
+}
+
+.branch-three {
+
+    --branch-color: #76617a;
+    --branch-light: #eee6ee;
+
+}
+
+.branch-four {
+
+    --branch-color: #947743;
+    --branch-light: #f1e7d2;
+
+}
+
+
+/* ==========================================
+   FAMILY TREE SECTION
+   ========================================== */
+
+.family-section {
+
+    max-width: 1400px;
+
+    margin: auto;
+
+    padding: 40px 30px 80px;
+
+}
+
+.branch {
+
+    margin-bottom: 35px;
+
+    background: var(--paper);
+
+    border: 1px solid var(--gold);
+
+    outline: 1px solid var(--border);
+
+    outline-offset: 5px;
+
+    box-shadow: 0 8px 25px #00000006;
+
+    scroll-margin-top: 10px;
+
+}
+
+.branch summary {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+
+    padding: 24px 30px;
+
+    background: var(--branch-light);
+
+    cursor: pointer;
+
+    list-style: none;
+
+    transition: background 0.4s ease;
+
+}
+
+.branch summary::-webkit-details-marker {
+
+    display: none;
+
+}
+
+.branch summary:hover {
+
+    background: var(--parchment);
+
+}
+
+.branch-number {
+
+    width: 55px;
+    height: 55px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid var(--gold);
+
+    background: var(--branch-color);
+
+    color: var(--light-gold);
+
+    font-size: 25px;
+
+    flex-shrink: 0;
+
+}
+
+.branch-title {
+
+    flex: 1;
+
+}
+
+.branch-title h2 {
+
+    font-size: 27px;
+
+    font-weight: normal;
+
+    color: var(--branch-color);
+
+}
+
+.branch-title p {
+
+    font-size: 13px;
+
+    color: var(--muted);
+
+    font-style: italic;
+
+}
+
+.arrow {
+
+    width: 12px;
+    height: 12px;
+
+    border-bottom: 2px solid var(--gold);
+    border-right: 2px solid var(--gold);
+
+    transform: rotate(45deg);
+
+    transition: transform 0.4s ease;
+
+    flex-shrink: 0;
+
+}
+
+.branch[open] .arrow {
+
+    transform: rotate(225deg);
+
+}
+
+.branch-content {
+
+    padding: 35px 25px;
+
+    text-align: center;
+
+}
+
+.branch[open] .branch-content {
+
+    animation: fadeUp 0.7s ease both;
+
+}
+
+.generation {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+
+    color: var(--branch-color);
+
+    font-weight: bold;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* ==========================================
+   COUPLES
+   ========================================== */
+
+.couple {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 16px;
+
+}
+
+.ancestor-couple {
+
+    width: fit-content;
+
+    max-width: 100%;
+
+    margin: auto;
+
+    padding: 30px 40px;
+
+    background: var(--branch-light);
+
+    border: 1px solid var(--border);
+
+}
+
+.person {
+
+    flex: 1;
+
+    min-width: 0;
+
+    text-align: center;
+
+}
+
+.person h3 {
+
+    font-size: 19px;
+
+    font-weight: normal;
+
+    color: var(--forest);
+
+    overflow-wrap: anywhere;
+
+}
+
+.person.single {
+
+    padding: 15px 0;
+
+}
+
+
+/* ==========================================
+   FAMILY MEMBER CARDS
+   ========================================== */
+
+.family-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(280px, 1fr));
+
+    gap: 25px;
+
+}
+
+.family-card {
+
+    position: relative;
+
+    padding: 30px 18px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #fffdf7,
+            #f7f1e4
+        );
+
+    border: 1px solid var(--border);
+
+    border-top: 3px solid var(--branch-color);
+
+    transition: 0.4s ease;
+
+    animation: fadeUp 0.8s ease both;
+
+}
+
+.family-card::before {
+
+    content: "❦";
+
+    position: absolute;
+
+    top: 4px;
+    right: 10px;
+
+    font-size: 18px;
+
+    color: var(--gold);
+
+    opacity: 0.65;
+
+}
+
+.family-card:hover {
+
+    transform: translateY(-7px);
+
+    border-color: var(--gold);
+
+    box-shadow: 0 12px 30px #51432216;
+
+}
+
+.family-card:nth-child(2) {
+
+    animation-delay: 0.1s;
+
+}
+
+.family-card:nth-child(3) {
+
+    animation-delay: 0.2s;
+
+}
+
+.family-card:nth-child(4) {
+
+    animation-delay: 0.3s;
+
+}
+
+.family-card:nth-child(5) {
+
+    animation-delay: 0.4s;
+
+}
+
+.family-card:nth-child(6) {
+
+    animation-delay: 0.5s;
+
+}
+
+.family-card:nth-child(7) {
+
+    animation-delay: 0.6s;
+
+}
+
+.relation {
+
+    display: inline-block;
+
+    padding: 5px 15px;
+
+    margin-bottom: 25px;
+
+    color: var(--branch-color);
+
+    background: var(--branch-light);
+
+    border: 1px solid var(--border);
+
+    font-size: 12px;
+
+    font-style: italic;
+
+}
+
+
+/* ==========================================
+   CHILDREN AND GRANDCHILDREN
+   ========================================== */
+
+.children-title {
+
+    font-size: 13px;
+
+    font-style: italic;
+
+    color: var(--branch-color);
+
+    margin-bottom: 18px;
+
+}
+
+.children {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    padding-top: 16px;
+
+    border-top: 1px solid var(--gold);
+
+}
+
+.child {
+
+    position: relative;
+
+    flex: 1;
+
+    min-width: 75px;
+
+    max-width: 145px;
+
+    padding: 15px 5px;
+
+    background: var(--branch-light);
+
+    border: 1px solid #b99a6040;
+
+    transition: 0.4s ease;
+
+}
+
+.child::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 1px;
+
+    height: 16px;
+
+    background: var(--gold);
+
+    left: 50%;
+
+    top: -17px;
+
+}
+
+.child:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 5px 15px #00000010;
+
+}
+
+.child h4 {
+
+    font-size: 14px;
+
+    font-weight: normal;
+
+    color: var(--forest);
+
+    overflow-wrap: anywhere;
+
+}
+
+.child p {
+
+    font-size: 11px;
+
+    color: var(--muted);
+
+    font-style: italic;
+
+}
+
+.pending {
+
+    margin-top: 20px;
+
+    padding: 12px;
+
+    border: 1px dashed var(--border);
+
+    color: var(--muted);
+
+    font-size: 13px;
+
+    font-style: italic;
+
+}
+
+
+/* ==========================================
+   CLASSIC QUOTE SECTION
+   ========================================== */
+
+.quote-section {
+
+    position: relative;
+
+    padding: 75px 25px;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            #3c5940,
+            var(--dark-forest)
+        );
+
+    color: var(--ivory);
+
+    text-align: center;
+
+    border-top: 3px double var(--gold);
+
+    border-bottom: 3px double var(--gold);
+
+}
+
+.quote-section blockquote {
+
+    max-width: 850px;
+
+    margin: 20px auto;
+
+    font-size: clamp(24px, 4vw, 40px);
+
+    line-height: 1.6;
+
+    font-style: italic;
+
+    font-weight: normal;
+
+}
+
+.quote-section p {
+
+    color: var(--light-gold);
+
+    font-size: 11px;
+
+    letter-spacing: 5px;
+
+}
+
+
+/* ==========================================
+   ABOUT SECTION
+   ========================================== */
+
+.about-section {
+
+    max-width: 1000px;
+
+    margin: auto;
+
+    padding: 80px 25px;
+
+    text-align: center;
+
+}
+
+.about-section > p {
+
+    max-width: 750px;
+
+    margin: 20px auto;
+
+    color: #596353;
+
+    font-size: 18px;
+
+}
+
+.about-section .signature {
+
+    font-size: 25px;
+
+    color: var(--gold);
+
+    font-style: italic;
+
+    margin-top: 35px;
+
+}
+
+
+/* ==========================================
+   CLASSIC FOOTER
+   ========================================== */
+
+footer {
+
+    padding: 50px 25px;
+
+    background: var(--dark-forest);
+
+    color: var(--ivory);
+
+    text-align: center;
+
+    border-top: 4px double var(--gold);
+
+}
+
+.footer-ornament {
+
+    color: var(--gold);
+
+    font-size: 40px;
+
+}
+
+footer h2 {
+
+    font-size: 35px;
+
+    font-weight: normal;
+
+    letter-spacing: 10px;
+
+}
+
+.footer-tagline {
+
+    font-size: 10px;
+
+    letter-spacing: 5px;
+
+    color: var(--light-gold);
+
+}
+
+footer p {
+
+    margin: 10px 0;
+
+    color: #c6d2bb;
+
+    font-size: 14px;
+
+}
+
+footer .copyright {
+
+    font-size: 12px;
+
+    margin-top: 25px;
+
+    color: #a8b5a1;
+
+}
+
+.back-top {
+
+    display: inline-block;
+
+    margin-top: 20px;
+
+    padding: 10px 22px;
+
+    border: 1px solid var(--gold);
+
+    color: var(--light-gold);
+
+    font-size: 13px;
+
+    transition: 0.4s ease;
+
+}
+
+.back-top:hover {
+
+    background: var(--light-gold);
+
+    color: var(--forest);
+
+}
+
+
+/* ==========================================
+   SCROLL REVEAL ANIMATION
+   Supported modern browsers only
+   ========================================== */
+
+@supports (animation-timeline: view()) {
+
+    .section-heading,
+    .founder-card,
+    .son-card {
+
+        animation: scrollReveal linear both;
+
+        animation-timeline: view();
+
+        animation-range: entry 0% entry 35%;
+
+    }
+
+    @keyframes scrollReveal {
+
+        from {
+
+            opacity: 0;
+
+            translate: 0 35px;
+
+        }
+
+        to {
+
+            opacity: 1;
+
+            translate: 0 0;
+
+        }
+
+    }
+
+}
+
+
+/* ==========================================
+   TABLET RESPONSIVE DESIGN
+   ========================================== */
+
+@media (max-width: 900px) {
+
+    .navbar {
+
+        padding: 18px 4%;
+
+    }
+
+    nav {
+
+        gap: 18px;
+
+    }
+
+    .hero {
+
+        min-height: 650px;
+
+        padding: 25px;
+
+    }
+
+    .hero-frame {
+
+        min-height: 600px;
+
+    }
+
+    .statistics {
+
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 15px;
+
+    }
+
+    .stat {
+
+        border: 1px solid var(--border);
+
+    }
+
+    .stat:last-child {
+
+        border-right: 1px solid var(--border);
+
+    }
+
+    .sons-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+        padding-top: 0;
+
+    }
+
+    .sons-grid::before,
+    .son-card::before {
+
+        display: none;
+
+    }
+
+}
+
+
+/* ==========================================
+   MOBILE RESPONSIVE DESIGN
+   ========================================== */
+
+@media (max-width: 600px) {
+
+    .navbar {
+
+        flex-direction: column;
+
+        gap: 15px;
+
+        padding: 15px 10px;
+
+    }
+
+    .logo {
+
+        font-size: 22px;
+
+    }
+
+    nav {
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+        gap: 15px;
+
+    }
+
+    nav a {
+
+        font-size: 13px;
+
+    }
+
+    .hero {
+
+        padding: 17px;
+
+        min-height: auto;
+
+    }
+
+    .hero-frame {
+
+        padding: 35px 12px;
+
+        min-height: 560px;
+
+        outline-offset: 4px;
+
+    }
+
+    .eyebrow {
+
+        font-size: 9px;
+
+        letter-spacing: 2px;
+
+    }
+
+    .hero h1 {
+
+        font-size: 39px;
+
+    }
+
+    .subtitle {
+
+        font-size: 16px;
+
+    }
+
+    .statistics {
+
+        padding: 0 15px;
+
+    }
+
+    .stat h2 {
+
+        font-size: 33px;
+
+    }
+
+    .stat p {
+
+        font-size: 12px;
+
+    }
+
+    .roots-section,
+    .family-section {
+
+        padding-left: 16px;
+        padding-right: 16px;
+
+    }
+
+    .founders {
+
+        gap: 12px;
+
+    }
+
+    .founder-card {
+
+        width: 44%;
+
+        padding: 25px 10px;
+
+    }
+
+    .founder-card h3 {
+
+        font-size: 19px;
+
+    }
+
+    .founder-card p {
+
+        font-size: 11px;
+
+    }
+
+    .portrait.large {
+
+        width: 80px;
+        height: 95px;
+
+        font-size: 30px;
+
+    }
+
+    .portrait {
+
+        width: 65px;
+        height: 76px;
+
+        font-size: 24px;
+
+    }
+
+    .portrait.small {
+
+        width: 45px;
+        height: 52px;
+
+        font-size: 14px;
+
+    }
+
+    .sons-grid {
+
+        gap: 15px;
+
+    }
+
+    .son-card {
+
+        padding: 20px 8px;
+
+    }
+
+    .son-card h3 {
+
+        font-size: 17px;
+
+    }
+
+    .son-card p {
+
+        font-size: 12px;
+
+    }
+
+    .branch summary {
+
+        padding: 18px 12px;
+
+        gap: 12px;
+
+    }
+
+    .branch-number {
+
+        width: 38px;
+        height: 45px;
+
+        font-size: 19px;
+
+    }
+
+    .branch-title h2 {
+
+        font-size: 21px;
+
+    }
+
+    .branch-title p {
+
+        font-size: 11px;
+
+    }
+
+    .branch-content {
+
+        padding: 25px 12px;
+
+    }
+
+    .family-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+
+    }
+
+    .ancestor-couple {
+
+        padding: 25px 15px;
+
+    }
+
+    .couple {
+
+        gap: 10px;
+
+    }
+
+    .person h3 {
+
+        font-size: 17px;
+
+    }
+
+    .generation {
+
+        font-size: 9px;
+
+        letter-spacing: 2px;
+
+    }
+
+    .about-section > p {
+
+        font-size: 16px;
+
+    }
+
+}
+
+
+/* ==========================================
+   REDUCED MOTION ACCESSIBILITY
+   ========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+
+        scroll-behavior: auto;
+
+    }
+
+    *,
+    *::before,
+    *::after {
+
+        animation: none !important;
+
+        transition: none !important;
+
+    }
+
+    .tree-wood path {
+
+        stroke-dashoffset: 0;
+
+    }
+
+    .tree-canopy ellipse {
+
+        opacity: 1;
+
+        scale: 1;
+
+    }
+
+    .leaves {
+
+        display: none;
+
+    }
+
+}
